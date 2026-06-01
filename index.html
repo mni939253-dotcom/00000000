@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>釋迦體育分析</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Noto Sans TC',sans-serif;
+}
+
+body{
+
+background:
+linear-gradient(
+180deg,
+#060614,
+#0d1022,
+#060614
+);
+
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+
+content:'';
+
+position:fixed;
+
+width:600px;
+height:600px;
+
+background:#7c3aed;
+
+filter:blur(220px);
+
+opacity:.15;
+
+top:-250px;
+left:-250px;
+
+z-index:-1;
+}
+
+body::after{
+
+content:'';
+
+position:fixed;
+
+width:600px;
+height:600px;
+
+background:#ff2d55;
+
+filter:blur(220px);
+
+opacity:.1;
+
+bottom:-250px;
+right:-250px;
+
+z-index:-1;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+/* 主圖 */
+
+.hero{
+text-align:center;
+margin-top:20px;
+}
+
+.hero img{
+
+width:100%;
+max-width:550px;
+
+border-radius:35px;
+
+box-shadow:
+0 0 20px #8b5cf6,
+0 0 50px rgba(139,92,246,.6);
+
+display:block;
+margin:auto;
+}
+
+/* 標題 */
+
+.record{
+text-align:center;
+margin-top:30px;
+}
+
+.tag{
+
+display:inline-block;
+
+padding:12px 25px;
+
+background:
+linear-gradient(
+90deg,
+#ff2d55,
+#ff7a00
+);
+
+border-radius:999px;
+
+font-weight:900;
+
+font-size:18px;
+
+box-shadow:
+0 0 20px #ff2d55;
+}
+
+.record h1{
+
+margin-top:15px;
+
+font-size:58px;
+
+font-weight:900;
+}
+
+.gold{
+
+color:#FFD700;
+
+text-shadow:
+0 0 15px #FFD700,
+0 0 30px #FFD700;
+}
+
+.subtitle{
+
+font-size:38px;
+
+font-weight:800;
+
+margin-top:10px;
+}
+
+.small{
+
+color:#d1d5db;
+
+font-size:20px;
+
+margin-top:10px;
+}
+
+/* 卡片 */
+
+.card{
+
+margin-top:30px;
+
+background:
+rgba(255,255,255,.05);
+
+backdrop-filter:blur(16px);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:25px;
+
+padding:30px;
+
+box-shadow:
+0 10px 35px rgba(0,0,0,.3);
+}
+
+.match{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:18px 0;
+
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.match:last-child{
+border:none;
+}
+
+.badge{
+
+background:#00e676;
+
+color:#000;
+
+font-weight:bold;
+
+padding:10px 18px;
+
+border-radius:12px;
+}
+
+/* 按鈕 */
+
+.btn{
+
+display:block;
+
+width:100%;
+
+text-align:center;
+
+padding:22px;
+
+margin-top:25px;
+
+font-size:28px;
+
+font-weight:900;
+
+text-decoration:none;
+
+color:white;
+
+border-radius:60px;
+
+background:
+linear-gradient(
+90deg,
+#ff2d55,
+#ff7a00
+);
+
+box-shadow:
+0 0 25px #ff2d55,
+0 0 45px #ff7a00;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+/* 標題 */
+
+.section-title{
+
+text-align:center;
+
+font-size:34px;
+
+font-weight:900;
+
+margin-bottom:20px;
+
+color:#FFD700;
+}
+
+/* 回饋 */
+
+.feedback{
+
+background:
+rgba(255,255,255,.04);
+
+padding:18px;
+
+margin-bottom:15px;
+
+border-radius:15px;
+
+border:1px solid rgba(255,255,255,.06);
+}
+
+.feedback b{
+color:#00ff99;
+}
+
+.info{
+
+font-size:22px;
+
+line-height:1.9;
+
+text-align:center;
+}
+
+.check{
+font-size:22px;
+margin:12px 0;
+}
+
+.footer-title{
+
+text-align:center;
+
+font-size:32px;
+
+font-weight:900;
+
+color:#FFD700;
+}
+
+@media(max-width:768px){
+
+.record h1{
+font-size:42px;
+}
+
+.subtitle{
+font-size:26px;
+}
+
+.btn{
+font-size:22px;
+}
+
+.section-title{
+font-size:28px;
+}
+
+.info,
+.check{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- 主圖 -->
+
+<div class="hero">
+<img src="logo.png" alt="釋迦體育">
+</div>
+
+<!-- 標題 -->
+
+<div class="record">
+
+<div class="tag">
+🔥 上週戰績 15過13
+</div>
+
+<h1 class="gold">
+9成勝率
+</h1>
+
+<div class="subtitle">
+跟著釋迦賺大發
+</div>
+
+<div class="small">
+誠信分析 絕不馬虎
+</div>
+
+<div class="small">
+別把辛苦錢浪費掉了
+</div>
+
+</div>
+
+<!-- 賽事 -->
+
+<div class="card">
+
+<div class="match">
+<div>⚾ MLB 賽事分析</div>
+<div class="badge">精選推薦</div>
+</div>
+
+<div class="match">
+<div>🏀 NBA 賽事分析</div>
+<div class="badge">精選推薦</div>
+</div>
+
+<div class="match">
+<div>🏆 FIFA世界盃 賽事分析</div>
+<div class="badge">精選推薦</div>
+</div>
+
+</div>
+
+<a href="https://lin.ee/ZNQ7rqv" class="btn">
+🔥 點我加入群組
+</a>
+
+<!-- 群組反饋 -->
+
+<div class="card">
+
+<div class="section-title">
+💬 群組反饋
+</div>
+
+<div class="feedback">
+<b>嚕嚕：</b><br>
+加入群組之後把之前自己亂下的都賺回來了
+</div>
+
+<div class="feedback">
+<b>小星：</b><br>
+還好有進來群組，不然已經破產了吧
+</div>
+
+<div class="feedback">
+<b>狸貓：</b><br>
+每天的體育單都超準，真的很強
+</div>
+
+<div class="feedback">
+<b>皮皮：</b><br>
+大家都會在群組聊天，超開心的
+</div>
+
+<div class="feedback">
+<b>黑哥：</b><br>
+每天必定要來群組炒熱一下氣氛
+</div>
+
+</div>
+
+<!-- 虧錢 -->
+
+<div class="card">
+
+<div class="section-title">
+📉 為什麼你的體育常常虧錢
+</div>
+
+<div class="info">
+很多人都是跟風下注，沒有分析<br>
+光聽球員就傻傻把錢都投入進去<br>
+這就是虧錢的原因
+</div>
+
+</div>
+
+<!-- 收綠 -->
+
+<div class="card">
+
+<div class="section-title">
+📈 群組收綠的原因
+</div>
+
+<div class="check">✔ 專業分析，抓出最適合下注場次</div>
+<div class="check">✔ 共同討論賽事，交流想法</div>
+<div class="check">✔ 每日賽事跟進，了解球隊優劣勢</div>
+
+<a href="https://lin.ee/ZNQ7rqv" class="btn">
+🔥 點我加入免費群組
+</a>
+
+</div>
+
+<!-- 底部 -->
+
+<div class="card">
+
+<div class="section-title">
+🕗 每日8點報隔日注單
+</div>
+
+<div class="info">
+賽事開場前1小時<br>
+關閉入群通道
+</div>
+
+<br>
+
+<div class="footer-title">
+釋迦體育群組
+</div>
+
+<a href="https://lin.ee/ZNQ7rqv" class="btn">
+🚀 馬上進群
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
